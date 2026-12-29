@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Playlist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/music.css" />
+</head>
+<body data-page="music">
+  <a href="surprise.html" class="back-badge">BACK ◀</a>
+
+  <main class="music-container">
+    <header class="music-heading">
+      <p class="subtitle">A SONG JUST FOR YOU</p>
+      <h1>Playlist</h1>
+    </header>
+
+    <div class="playlist-layout">
+      <section class="player-area">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/4MUMAyFbl9I"
+            title="Special Song"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="audio-bar">
+          <button type="button" class="play-btn" id="musicPlayBtn">▶ Play Lagu Lokal</button>
+          <span class="song-title">Midnight Rose &amp; Velvet Memories ♥</span>
+          <audio id="localSong" src="../image/lagu1.mpeg" loop></audio>
+        </div>
+      </section>
+
+      <aside class="side-gallery" aria-label="Foto pendamping playlist">
+        <div class="neon-frame"><img src="../image/kenangan1.jpeg" alt="Kenangan 1" /></div>
+        <div class="neon-frame"><img src="../image/kenangan2.jpeg" alt="Kenangan 2" /></div>
+        <div class="neon-frame"><img src="../image/kenangan3.jpeg" alt="Kenangan 3" /></div>
+      </aside>
+    </div>
+    <span class="sticker s1" aria-hidden="true">♥</span>
+    <span class="sticker s2" aria-hidden="true">🪐</span>
+    <span class="sticker s3" aria-hidden="true">🐳</span>
+    <span class="sticker s4" aria-hidden="true">✦</span>
+  </main>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

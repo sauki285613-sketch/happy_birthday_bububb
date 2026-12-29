@@ -1,0 +1,1 @@
+Taruh foto dan audio di folder ini: photo1.jpg, photo2.jpg, photo3.jpg, photo4.jpg, portrait.jpg, album-cover.jpg, song.mp3.\n

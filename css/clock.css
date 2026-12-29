@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 46, 147, 0.22), transparent 42%),
+    radial-gradient(circle at 85% 80%, rgba(168, 85, 247, 0.26), transparent 44%),
+    linear-gradient(135deg, #07050c 0%, #1b0b2e 50%, #3b0d2f 100%);
+  color: #fae8ff;
+}
+
+.back-badge {
+  position: fixed;
+  top: 22px;
+  right: 24px;
+  z-index: 30;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #ff85cb;
+  background: rgba(34, 14, 51, 0.88);
+  border: 1px solid rgba(255, 128, 206, 0.78);
+  box-shadow: 0 0 16px rgba(168, 85, 247, 0.38);
+  transition: all 0.3s ease;
+}
+
+.back-badge:hover {
+  color: #ffffff;
+  background: linear-gradient(90deg, #d946ef, #ec4899);
+}
+
+.clock-container {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #e879f9;
+  margin-bottom: 10px;
+}
+
+.clock-heading h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(64px, 9vw, 102px);
+  font-weight: 400;
+  padding: 4px 16px;
+  background: linear-gradient(90deg, #ff85cb, #e879f9, #ff4da6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 15px rgba(255, 77, 166, 0.58));
+}
+
+.description {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 300;
+  color: #f5d0fe;
+}
+
+.timer-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 160px));
+  gap: 20px;
+}
+
+.time-card {
+  padding: 28px 14px;
+  border-radius: 24px;
+  background: linear-gradient(160deg, rgba(33, 15, 50, 0.88), rgba(58, 15, 47, 0.8));
+  border: 1px solid rgba(255, 128, 206, 0.48);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.62), 0 0 18px rgba(168, 85, 247, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.time-card:hover {
+  transform: translateY(-9px);
+  border-color: #ff8cd6;
+  box-shadow: 0 20px 38px rgba(0, 0, 0, 0.78), 0 0 26px rgba(255, 77, 166, 0.62);
+}
+
+.time-value {
+  font-size: 40px;
+  font-weight: 600;
+  color: #ffffff;
+  text-shadow: 0 0 16px rgba(255, 77, 166, 0.8);
+}
+
+.time-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #e879f9;
+}
+
+.moment-quote {
+  margin-top: 38px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 34px;
+  color: #ffa3da;
+  text-shadow: 0 0 12px rgba(232, 121, 249, 0.58);
+}
+
+@media (max-width: 640px) {
+  .timer-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* =========================
+   STICKER NEON DECORATION
+========================= */
+
+.sticker {
+    position: fixed;
+    pointer-events: none;
+    user-select: none;
+    z-index: 4;
+
+    font-size: 38px;
+    line-height: 1;
+    color: #ff6ec7;
+
+    text-shadow:
+        0 0 10px rgba(255, 77, 166, 0.85),
+        0 0 24px rgba(168, 85, 247, 0.65);
+
+    animation: stickerFloat 5.2s ease-in-out infinite, stickerGlow 3.2s ease-in-out infinite;
+    will-change: transform, opacity;
+}
+
+.sticker.s1 {
+    top: 18%;
+    left: 3.5%;
+    font-size: 44px;
+    color: #ff5cb8;
+    animation-delay: 0s, 0.2s;
+}
+
+.sticker.s2 {
+    bottom: 14%;
+    left: 4%;
+    font-size: 42px;
+    color: #e879f9;
+    text-shadow:
+        0 0 12px rgba(232, 121, 249, 0.85),
+        0 0 26px rgba(255, 77, 166, 0.55);
+    animation-delay: 1.2s, 0.9s;
+}
+
+.sticker.s3 {
+    top: 44%;
+    right: 3.5%;
+    font-size: 40px;
+    color: #f472b6;
+    animation-delay: 2.1s, 1.4s;
+}
+
+.sticker.s4 {
+    bottom: 18%;
+    right: 5%;
+    font-size: 34px;
+    color: #c084fc;
+    text-shadow:
+        0 0 12px rgba(192, 132, 252, 0.9),
+        0 0 26px rgba(168, 85, 247, 0.65);
+    animation-delay: 0.7s, 1.9s;
+}
+
+@keyframes stickerFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-4deg);
+    }
+    50% {
+        transform: translateY(-14px) rotate(6deg);
+    }
+}
+
+@keyframes stickerGlow {
+    0%, 100% {
+        opacity: 0.72;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .sticker {
+        font-size: 28px;
+    }
+
+    .sticker.s1 { top: 12%; left: 3%; font-size: 30px; }
+    .sticker.s2 { bottom: 10%; left: 3%; font-size: 28px; }
+    .sticker.s3 { top: 52%; right: 2.5%; font-size: 28px; }
+    .sticker.s4 { bottom: 14%; right: 3%; font-size: 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sticker {
+        animation: none;
+    }
+}

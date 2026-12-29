@@ -1,0 +1,219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 46, 147, 0.22), transparent 42%),
+    radial-gradient(circle at 85% 80%, rgba(168, 85, 247, 0.26), transparent 44%),
+    linear-gradient(135deg, #07050c 0%, #1b0b2e 50%, #3b0d2f 100%);
+  color: #fae8ff;
+  overflow-x: hidden;
+}
+
+.back-badge {
+  position: fixed;
+  top: 22px;
+  right: 24px;
+  z-index: 30;
+  text-decoration: none;
+  padding: 10px 24px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #ff85cb;
+  background: rgba(34, 14, 51, 0.88);
+  border: 1px solid rgba(255, 128, 206, 0.78);
+  box-shadow: 0 0 16px rgba(168, 85, 247, 0.38);
+  transition: all 0.3s ease;
+}
+
+.back-badge:hover {
+  color: #ffffff;
+  background: linear-gradient(90deg, #d946ef, #ec4899);
+  box-shadow: 0 0 22px rgba(236, 72, 153, 0.85);
+}
+
+.memory-container {
+  position: relative;
+  min-height: 100vh;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 76px 24px 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.memory-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #e879f9;
+  margin-bottom: 10px;
+}
+
+.memory-heading h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(62px, 9vw, 98px);
+  font-weight: 400;
+  padding: 4px 16px;
+  background: linear-gradient(90deg, #ff85cb, #e879f9, #ff4da6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 15px rgba(255, 77, 166, 0.58));
+}
+
+.memory-sub {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 300;
+  color: #f5d0fe;
+}
+
+.polaroid-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 22px;
+  justify-items: center;
+  align-items: start;
+}
+
+.polaroid {
+  width: 100%;
+  max-width: 214px;
+  padding: 10px 10px 14px;
+  background: linear-gradient(160deg, rgba(40, 17, 60, 0.92), rgba(68, 16, 54, 0.86));
+  border: 1px solid rgba(255, 128, 206, 0.48);
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.65), 0 0 18px rgba(168, 85, 247, 0.24);
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.36s ease, border-color 0.36s ease;
+}
+
+.polaroid img {
+  width: 100%;
+  height: 176px;
+  object-fit: cover;
+  border-radius: 9px;
+  display: block;
+}
+
+.polaroid figcaption {
+  margin-top: 10px;
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 25px;
+  line-height: 1.15;
+  color: #ffa3da;
+}
+
+/* Variasi rotasi .p1 - .p40 */
+.p1  { transform: rotate(-4deg); }
+.p2  { transform: rotate(3deg); }
+.p3  { transform: rotate(-3deg); }
+.p4  { transform: rotate(4deg); }
+.p5  { transform: rotate(3deg); }
+.p6  { transform: rotate(-4deg); }
+.p7  { transform: rotate(3deg); }
+.p8  { transform: rotate(-3deg); }
+.p9  { transform: rotate(-2.5deg); }
+.p10 { transform: rotate(3.5deg); }
+.p11 { transform: rotate(-4deg); }
+.p12 { transform: rotate(2.5deg); }
+.p13 { transform: rotate(3deg); }
+.p14 { transform: rotate(-3.5deg); }
+.p15 { transform: rotate(4deg); }
+.p16 { transform: rotate(-3deg); }
+.p17 { transform: rotate(-4deg); }
+.p18 { transform: rotate(3deg); }
+.p19 { transform: rotate(-2.5deg); }
+.p20 { transform: rotate(3.5deg); }
+.p21 { transform: rotate(-3deg); }
+.p22 { transform: rotate(2.5deg); }
+.p23 { transform: rotate(-4deg); }
+.p24 { transform: rotate(3deg); }
+.p25 { transform: rotate(2.5deg); }
+.p26 { transform: rotate(-3.5deg); }
+.p27 { transform: rotate(4deg); }
+.p28 { transform: rotate(-2.5deg); }
+.p29 { transform: rotate(-3.5deg); }
+.p30 { transform: rotate(3deg); }
+.p31 { transform: rotate(-4deg); }
+.p32 { transform: rotate(2.5deg); }
+.p33 { transform: rotate(3.5deg); }
+.p34 { transform: rotate(-3deg); }
+.p35 { transform: rotate(2deg); }
+.p36 { transform: rotate(-3.5deg); }
+.p37 { transform: rotate(3deg); }
+.p38 { transform: rotate(-2.5deg); }
+.p39 { transform: rotate(4deg); }
+.p40 { transform: rotate(-3deg); }
+
+.polaroid:hover {
+  transform: translateY(-10px) scale(1.06) rotate(0deg);
+  z-index: 10;
+  border-color: #ff8cd6;
+  box-shadow: 0 22px 42px rgba(0, 0, 0, 0.8), 0 0 26px rgba(255, 77, 166, 0.65);
+}
+
+.sticker {
+  position: fixed;
+  pointer-events: none;
+  font-size: 36px;
+  color: #ff6ec7;
+  text-shadow: 0 0 14px rgba(255, 77, 166, 0.78);
+  z-index: 1;
+}
+
+.s1 { top: 20%; left: 3%; }
+.s2 { bottom: 14%; left: 4%; }
+.s3 { top: 45%; right: 3%; }
+.s4 { bottom: 18%; right: 5%; color: #c084fc; }
+
+@media (max-width: 1024px) {
+  .polaroid-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .polaroid-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .memory-container {
+    padding: 72px 14px 60px;
+  }
+
+  .polaroid {
+    max-width: none;
+    padding: 8px 8px 12px;
+  }
+
+  .polaroid img {
+    height: 140px;
+  }
+
+  .polaroid figcaption {
+    font-size: 21px;
+  }
+
+  .sticker {
+    font-size: 26px;
+  }
+}
